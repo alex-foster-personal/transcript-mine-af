@@ -4,6 +4,8 @@
 
 Started Thu 8 Oct 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![Counts of retried failures, repeated reads and waiting found in a coding agent's log, then the prompts a person typed with a password hidden.](docs/demo.svg)
+
 ## Requirements
 
 - Python 3.11 or newer. No other packages.
