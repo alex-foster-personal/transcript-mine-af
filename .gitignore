@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+# local settings and tool output, which can hold private transcript text
+tmine.toml
+*.jsonl

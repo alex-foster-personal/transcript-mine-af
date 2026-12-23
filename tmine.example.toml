@@ -1,0 +1,15 @@
+# Example settings for tmine. Copy to tmine.toml, edit, then pass --config tmine.toml.
+# Every key is optional. Values shown for the numbers are the defaults.
+
+# Used when no path is given on the command line. "~" works; relative paths are
+# relative to this file.
+paths = ["~/.claude/projects", "~/.codex/sessions"]
+
+# Extra regular expressions to mask in the output, on top of the built-in ones.
+redact = ['(?i)example person', '[a-z0-9.-]+\.example\.com']
+
+max_chars = 400
+big_read_lines = 1000
+reread_limit = 3
+retry_limit = 3
+park_idle_minutes = 30
